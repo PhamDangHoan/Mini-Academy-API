@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Node.js Cơ Bản",
+    "description": "NodeJS dành cho người mới",
+    "price": 500000,
+    "instructor": "Nguyễn Văn A"
+  },
+  {
+    "id": 2,
+    "title": "ExpressJS",
+    "description": "REST API với Express",
+    "price": 700000,
+    "instructor": "Trần Văn B"
+  }
+]
