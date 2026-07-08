@@ -1,7 +1,7 @@
 import User from "../models/User.js";
 import generateToken from "../utils/generateToken.js";
 
-// @desc Register user
+// Đăng ký tài khoản mới
 // @route POST /api/auth/register
 // @access Public
 export const register = async (req, res, next) => {
@@ -41,7 +41,7 @@ export const register = async (req, res, next) => {
   }
 };
 
-// @desc Login user
+// Đăng nhập và cấp token cho người dùng
 // @route POST /api/auth/login
 // @access Public
 export const login = async (req, res, next) => {
@@ -66,7 +66,7 @@ export const login = async (req, res, next) => {
   }
 };
 
-// @desc Get current user profile
+// Lấy thông tin hồ sơ của người dùng đang đăng nhập
 // @route GET /api/auth/profile
 // @access Private
 export const getProfile = async (req, res, next) => {

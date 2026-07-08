@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
 import bcrypt from "bcryptjs";
 
-// Schema người dùng
+// Schema lưu thông tin người dùng trong MongoDB
 const userSchema = new mongoose.Schema(
   {
     name: {

@@ -1,5 +1,6 @@
 import { body, validationResult } from "express-validator";
 
+// Kiểm tra dữ liệu đầu vào khi tạo hoặc cập nhật khóa học
 export const validateCourse = [
   body("title").notEmpty().withMessage("Title is required"),
 

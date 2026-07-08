@@ -14,6 +14,7 @@ import { protect, authorize } from "../middleware/auth.middleware.js";
 
 const router = express.Router();
 
+// Route công khai cho người dùng xem khóa học
 /*
     Public Routes
 */
@@ -33,6 +34,7 @@ router.get("/", getCourses);
 
 router.get("/:id", getCourseById);
 
+// Route chỉ dành cho admin để quản lý khóa học
 /*
     Admin Routes
 */

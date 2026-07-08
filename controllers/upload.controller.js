@@ -1,3 +1,4 @@
+// Xử lý upload ảnh và trả về đường dẫn file cho client
 export const uploadImage = async (req, res) => {
   if (!req.file) {
     return res.status(400).json({

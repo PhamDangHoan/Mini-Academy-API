@@ -18,33 +18,31 @@ import courseRoutes from "./routes/course.routes.js";
 
 const app = express();
 
+// Middleware chung cho toàn bộ ứng dụng
 app.use(cors());
-
 app.use(logger);
-
 app.use(limiter);
 app.use(express.json());
 
+// Cho phép truy cập các file tĩnh như ảnh upload
 app.use("/uploads", express.static("uploads"));
 
+// Mount các route API
 app.use("/api/auth", authRoutes);
 app.use("/api/upload", uploadRoutes);
 
-app.use(
-  "/api-docs",
+// Tài liệu API bằng Swagger
+app.use("/api-docs", swaggerUI.serve, swaggerUI.setup(swaggerSpec));
 
-  swaggerUI.serve,
-
-  swaggerUI.setup(swaggerSpec),
-);
-
+// Route kiểm tra server đang hoạt động
 app.get("/", (req, res) => {
   res.send("Mini Academy API is running");
 });
 
+// Route quản lý khóa học
 app.use("/api/courses", courseRoutes);
 
-// Luôn đặt cuối
+// Middleware xử lý lỗi phải đặt ở cuối cùng
 app.use(errorHandler);
 
 export default app;

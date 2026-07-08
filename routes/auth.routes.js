@@ -11,6 +11,7 @@ import {
 
 const router = express.Router();
 
+// Route cho xác thực người dùng
 /**
  * @swagger
  * /api/auth/register:

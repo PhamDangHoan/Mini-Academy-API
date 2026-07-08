@@ -1,8 +1,9 @@
 import mongoose from "mongoose";
 
+// Hàm kết nối tới MongoDB cho toàn bộ ứng dụng
 const connectDB = async () => {
   try {
-    // Nếu đã kết nối thì không kết nối lại
+    // Nếu đã kết nối rồi thì bỏ qua bước kết nối lại
     if (mongoose.connection.readyState === 1) {
       return mongoose.connection;
     }
@@ -15,6 +16,7 @@ const connectDB = async () => {
 
     return conn;
   } catch (error) {
+    // Nếu kết nối thất bại, in lỗi và ném exception để xử lý ở tầng trên
     console.error("MongoDB Connection Failed");
     console.error(error);
 

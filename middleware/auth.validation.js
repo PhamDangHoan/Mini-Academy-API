@@ -1,7 +1,7 @@
 import { body, validationResult } from "express-validator";
 
 /**
- * Validation Register
+ * Kiểm tra dữ liệu đầu vào khi đăng ký tài khoản
  */
 export const validateRegister = [
   body("name")
@@ -44,7 +44,7 @@ export const validateRegister = [
 ];
 
 /**
- * Validation Login
+ * Kiểm tra dữ liệu đầu vào khi đăng nhập
  */
 export const validateLogin = [
   body("email").trim().isEmail().withMessage("Invalid email"),

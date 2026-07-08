@@ -3,7 +3,7 @@ import jwt from "jsonwebtoken";
 import User from "../models/User.js";
 
 /**
- * Middleware kiểm tra đăng nhập
+ * Middleware kiểm tra người dùng đã đăng nhập thông qua JWT
  */
 export const protect = async (req, res, next) => {
   try {
@@ -43,7 +43,7 @@ export const protect = async (req, res, next) => {
 };
 
 /**
- * Phân quyền
+ * Middleware kiểm tra vai trò người dùng có được phép truy cập hay không
  */
 export const authorize = (...roles) => {
   return (req, res, next) => {

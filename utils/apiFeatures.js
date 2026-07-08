@@ -1,3 +1,4 @@
+// Class hỗ trợ xử lý tìm kiếm, lọc, sắp xếp và phân trang cho các query MongoDB
 class APIFeatures {
   constructor(model, queryString) {
     this.model = model;

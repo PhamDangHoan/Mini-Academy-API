@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 
-// Schema khóa học
+// Schema lưu thông tin khóa học trong MongoDB
 const courseSchema = new mongoose.Schema(
   {
     title: {

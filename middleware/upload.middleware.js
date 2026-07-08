@@ -2,12 +2,12 @@ import multer from "multer";
 import path from "path";
 import fs from "fs";
 
-// Tạo thư mục uploads nếu chưa tồn tại
+// Tạo thư mục uploads nếu chưa tồn tại để lưu ảnh tải lên
 if (!fs.existsSync("uploads")) {
   fs.mkdirSync("uploads");
 }
 
-// Cấu hình nơi lưu file
+// Cấu hình nơi lưu file và tên file khi upload
 const storage = multer.diskStorage({
   destination(req, file, cb) {
     cb(null, "uploads/");
@@ -20,7 +20,7 @@ const storage = multer.diskStorage({
   },
 });
 
-// Chỉ cho phép upload ảnh
+// Chỉ cho phép upload các file ảnh
 const fileFilter = (req, file, cb) => {
   if (file.mimetype.startsWith("image")) {
     cb(null, true);

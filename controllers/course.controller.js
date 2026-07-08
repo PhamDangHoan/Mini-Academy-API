@@ -3,7 +3,7 @@ import APIFeatures from "../utils/apiFeatures.js";
 import asyncHandler from "../utils/asyncHandler.js";
 
 /**
- * @desc    Lấy danh sách khóa học
+ * Lấy danh sách khóa học, hỗ trợ tìm kiếm, lọc, sắp xếp và phân trang
  * @route   GET /api/courses
  */
 export const getCourses = asyncHandler(async (req, res) => {
@@ -37,7 +37,7 @@ export const getCourses = asyncHandler(async (req, res) => {
 });
 
 /**
- * @desc    Lấy chi tiết khóa học
+ * Lấy thông tin chi tiết của một khóa học theo ID
  * @route   GET /api/courses/:id
  */
 export const getCourseById = async (req, res, next) => {
@@ -59,7 +59,7 @@ export const getCourseById = async (req, res, next) => {
 };
 
 /**
- * @desc    Tạo khóa học
+ * Tạo mới một khóa học
  * @route   POST /api/courses
  */
 export const createCourse = asyncHandler(async (req, res) => {
@@ -73,7 +73,7 @@ export const createCourse = asyncHandler(async (req, res) => {
 });
 
 /**
- * @desc    Cập nhật khóa học
+ * Cập nhật thông tin khóa học đã tồn tại
  * @route   PUT /api/courses/:id
  */
 export const updateCourse = asyncHandler(async (req, res) => {
@@ -105,7 +105,7 @@ export const updateCourse = asyncHandler(async (req, res) => {
 });
 
 /**
- * @desc    Xóa khóa học
+ * Xóa một khóa học khỏi hệ thống
  * @route   DELETE /api/courses/:id
  */
 export const deleteCourse = asyncHandler(async (req, res) => {
